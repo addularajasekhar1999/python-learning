@@ -1,5 +1,5 @@
 x =int(input("Enter a number: "))
-y =int(input("enter a number: "))
+y =int(input("Enter a number: "))
 
-z = x + y
-print(z)
+print
+("Addition of two numbers is: ", x+y)
