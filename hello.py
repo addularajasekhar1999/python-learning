@@ -2,6 +2,7 @@
 name = input("What is your name? ")
 name = name.strip()
 name = name.capitalize()
+name = name.title()
 
 """
 we can able to write multi-line comments in python using triple quotes.
@@ -27,5 +28,18 @@ name = name.capitalize()
 output :
 What is your name?        chinna  
 Hello, Chinna! Welcome to the world of Python programming.
+'''
+'''
+example:
+Capatalize the first letter of each word in a string using the title() method.
+name = name.title()
 
+output :
+What is your name?        arjun king
+Hello, Arjun King! Welcome to the world of Python programming.
+
+name = name.strip().title()
+we can also combine the methods to remove white spaces and capitalize the first letter of each word in a string.
+
+name = input("What is your name? ").strip().title() - we can also combine the methods to remove white spaces and capitalize the first letter of each word in a string. 
 '''
