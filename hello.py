@@ -49,7 +49,7 @@ name = input("What is your name? ").strip().title() - we can also combine the me
 '''def is used for defining a function in python.
 A function is a block of code that performs a specific task and can be reused multiple times in a program. 
 Functions help to organize code, improve readability, and reduce redundancy.'''
-
+'''
 def hello():
     print("hello")
 
@@ -63,6 +63,7 @@ hello
 Arjun
 
 -------------------------------------
+'''
 
 
-
+ 
