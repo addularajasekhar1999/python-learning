@@ -1,4 +1,4 @@
-#First Program
+'''#First Program
 name = input("What is your name? ")
 name = name.strip()
 name = name.capitalize()
@@ -11,7 +11,7 @@ print("Hello, " + name)
 print("Hello,", name +"! Welcome to the world of Python programming.")
 
 '''
-Example:
+'''Example:
 Remove white spaces from the beginning and end of a string using the strip() method.
 name = name.strip()
 name = "   John Doe   "
@@ -43,3 +43,26 @@ we can also combine the methods to remove white spaces and capitalize the first 
 
 name = input("What is your name? ").strip().title() - we can also combine the methods to remove white spaces and capitalize the first letter of each word in a string. 
 '''
+
+#Example:
+
+'''def is used for defining a function in python.
+A function is a block of code that performs a specific task and can be reused multiple times in a program. 
+Functions help to organize code, improve readability, and reduce redundancy.'''
+
+def hello():
+    print("hello")
+
+name = input("What is your name? ").strip().title()
+hello()
+print(name)
+
+output :
+What is your name? Arjun
+hello
+Arjun
+
+-------------------------------------
+
+
+
